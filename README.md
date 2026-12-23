@@ -19,8 +19,9 @@ $$
 ### Active Coefficient Set
 
 $$
-\boxed{A = \Big\{ j : \frac{\lvert \beta_j \rvert}{\sum_k \lvert \beta_k \rvert} > \tau \Big\}}
+\boxed{A = \Big\lbrace j : \frac{\lvert \beta_j \rvert}{\sum_k \lvert \beta_k \rvert} > \tau \Big\rbrace}
 $$
+
 
 The included Jupyter notebook provides the complete $S_3$ implementation, matched-control baselines, and the evaluation pipeline across eight binary tabular datasets (measuring coefficient balance, prediction variability under feature perturbation, SHAP stability, comprehensiveness, and sufficiency).
 
