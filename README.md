@@ -5,18 +5,20 @@ Official code repository accompanying the paper:
 
 ---
 
----
+
 
 ## Overview
 
 **Sparse-Selective Similarity (S₃)** is a regularisation penalty designed to reduce differences between dominant coefficients in a sparse logistic regression model:
 
-```math
-\(R_{S_3}(\beta) = \sum_{i < j;\, i,j \in A} \vert{}\beta_i - \beta_j\vert{}, \quad A = \left\{ j \;\middle\vert{}\; \frac{\vert{}\beta_j\vert{}}{\sum_k \vert{}\beta_k\vert{}} > \tau \right\} \%\%\)MAGIT_PARSER_PROTECT%%```
+$$
+R_{S_3}(\beta) = \sum_{i < j;\, i,j \in A} \lvert \beta_i - \beta_j \rvert, \quad A = \left\{ j \;\middle\vert\; \frac{\lvert \beta_j \rvert}{\sum_k \lvert \beta_k \rvert} > \tau \right\}
+$$
 
 The included Jupyter notebook contains the S₃ penalty implementation, matched-control baselines, and the full evaluation pipeline across eight binary tabular datasets (coefficient concentration, prediction variability under feature perturbation, SHAP stability, comprehensiveness, and sufficiency).
 
 ---
+
 
 ## Usage
 
