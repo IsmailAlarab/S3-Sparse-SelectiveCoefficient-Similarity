@@ -2,7 +2,6 @@
 
 Official code repository accompanying the paper:  
 **"Sparse-Selective Coefficient Similarity in Logistic Regression: Effects on Feature Balance and Local Explanations"**  
-*Ismail Alarab, Mohammad Naiseh, and Simant Prakoonwit*
 
 ---
 
